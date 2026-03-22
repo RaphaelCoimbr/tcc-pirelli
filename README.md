@@ -2,7 +2,16 @@
 
 Sistema completo de monitoramento de máquinas industriais com dashboard em tempo real, assistente IA e comunicação integrada.
 
-## 🚀 Funcionalidades
+## 🚀 Link para Teste (Vercel)
+**Acesse o sistema aqui:** [https://tccquase-pronto-main-kdwacbfpy-joaozinfreitas32-8441s-projects.vercel.app](https://tccquase-pronto-main-kdwacbfpy-joaozinfreitas32-8441s-projects.vercel.app)
+
+## 🔐 Credenciais de Acesso
+**Login:** `coimbra001`  
+**Senha:** `Deuslindo12@`
+
+---
+
+## 📋 Funcionalidades
 
 ### ✅ Dashboard Principal
 - Visão geral de todas as máquinas em tempo real
@@ -53,20 +62,13 @@ Sistema completo de monitoramento de máquinas industriais com dashboard em temp
 - Filtros por tipo de evento
 - Estatísticas de eventos
 
-## 🔐 Credenciais de Acesso
-
-**Login:** `coimbra001`  
-**Senha:** `Deuslindo12@`
-
 ## 🎨 Design
-
 O sistema utiliza o tema oficial da Pirelli:
 - **Vermelho Pirelli:** #E4002B (cor primária)
 - **Preto:** #000000 (fundo)
 - **Cinza Escuro:** #1a1a1a (cards e elementos)
 
 ## 🛠️ Tecnologias
-
 - **Frontend:** Next.js 16 + React 19
 - **UI:** Tailwind CSS v4 + shadcn/ui
 - **Gráficos:** Recharts
@@ -75,8 +77,7 @@ O sistema utiliza o tema oficial da Pirelli:
 - **Banco de Dados:** PostgreSQL (Neon) - estrutura completa em `/scripts`
 
 ## 📁 Estrutura do Projeto
-
-\`\`\`
+```
 ├── app/
 │   ├── dashboard/          # Dashboard principal
 │   ├── machines/           # Gestão de máquinas
@@ -93,10 +94,9 @@ O sistema utiliza o tema oficial da Pirelli:
 ├── components/            # Componentes React
 ├── lib/                   # Utilitários e helpers
 └── scripts/               # Scripts de banco de dados
-\`\`\`
+```
 
 ## 🔌 API Endpoints
-
 ### Autenticação
 - `POST /api/auth/login` - Login do usuário
 - `GET /api/auth/me` - Dados do usuário autenticado
@@ -124,9 +124,7 @@ O sistema utiliza o tema oficial da Pirelli:
 - `GET /api/history` - Log de atividades
 
 ## 🗄️ Banco de Dados
-
 Estrutura SQL completa disponível em `/scripts`:
-
 1. `001-create-tables.sql` - Criação de tabelas
 2. `002-seed-data.sql` - Dados iniciais
 3. `setup-database.py` - Script de configuração Python
@@ -139,7 +137,6 @@ Estrutura SQL completa disponível em `/scripts`:
 - `activity_log` - Log de atividades
 
 ## 🚀 Como Usar
-
 1. **Acesse o sistema** com as credenciais fornecidas
 2. **Dashboard:** Visualize o status geral
 3. **Máquinas:** Clique em qualquer máquina para ver detalhes e gráficos
@@ -148,10 +145,8 @@ Estrutura SQL completa disponível em `/scripts`:
 6. **Relatórios:** Gere análises de performance
 
 ## 🔄 Integração com ESP32/IoT
-
 O sistema está preparado para receber dados de dispositivos IoT via API REST:
-
-\`\`\`javascript
+```javascript
 // Exemplo de envio de dados do ESP32
 POST /api/readings
 {
@@ -161,10 +156,9 @@ POST /api/readings
   "vibration": 3.1,
   "speed": 1450
 }
-\`\`\`
+```
 
 ## 📝 Instalação para Produção
-
 Para deploy em produção:
 1. Configure banco de dados PostgreSQL (Neon recomendado)
 2. Execute os scripts SQL em `/scripts`
@@ -172,7 +166,6 @@ Para deploy em produção:
 4. Deploy na Vercel usando o botão **Publish**
 
 ## 💡 Recursos do Assistente IA
-
 O assistente pode ajudar com:
 - Análise de alertas críticos
 - Status geral das máquinas
@@ -182,5 +175,4 @@ O assistente pode ajudar com:
 - Geração de relatórios
 
 ## 📞 Suporte
-
 Sistema desenvolvido para Pirelli com as melhores práticas de desenvolvimento web moderno.
