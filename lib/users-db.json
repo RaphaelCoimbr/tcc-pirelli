@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Coimbra User",
+    "email": "coimbra@pirelli.com",
+    "username": "coimbra001",
+    "password": "Deuslindo12@",
+    "role": "admin",
+    "area": "mecânica",
+    "is_master": true,
+    "status": "active",
+    "created_at": "2024-01-01T00:00:00.000Z",
+    "permissions": [
+      "all"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "raphaeo",
+    "email": "davisantosurina@gmail.com",
+    "username": "raphaeo001",
+    "password": "B302010",
+    "role": "operator",
+    "area": "elétrica",
+    "status": "active",
+    "is_master": false,
+    "created_at": "2026-04-12T18:23:24.500Z"
+  }
+]

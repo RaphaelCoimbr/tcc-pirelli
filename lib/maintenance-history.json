@@ -1,0 +1,63 @@
+[
+  {
+    "id": 0,
+    "machine_id": 1,
+    "machine_name": "Extrusora 01",
+    "description": "Superaquecimento no rolamento",
+    "status": "Resolvido",
+    "tipo_area": "mecânica",
+    "created_at": "2026-04-02T14:00:00.000Z",
+    "technician": "Carlos Oliveira",
+    "started_at": "2026-04-02T14:30:00.000Z",
+    "resolved_at": "2026-04-02T16:15:00.000Z",
+    "problem_found": "Falta de lubrificação no rolamento traseiro",
+    "solution_applied": "Limpeza e lubrificação com graxa de alta temperatura",
+    "observations": "Recomendado verificar novamente em 15 dias"
+  },
+  {
+    "id": 1,
+    "machine_id": 3,
+    "machine_name": "Misturador 03",
+    "description": "Vibração excessiva no motor principal",
+    "status": "Resolvido",
+    "tipo_area": "mecânica",
+    "created_at": "2026-04-03T08:30:00.000Z",
+    "technician": "Coimbra User (ID: 3444211313)",
+    "started_at": "2026-04-04T02:12:32.374Z",
+    "resolved_at": "2026-04-04T02:13:00.588Z",
+    "problem_found": "EU FIZ ANALISE",
+    "solution_applied": "AOAOAOAO\n",
+    "observations": ""
+  },
+  {
+    "id": 2,
+    "machine_id": 12,
+    "machine_name": "Vulcanizadora Linha 5",
+    "description": "Vazamento de vapor na válvula de segurança",
+    "status": "Resolvido",
+    "tipo_area": "mecânica",
+    "created_at": "2026-04-03T09:15:00.000Z",
+    "technician": "Coimbra User (ID: DADADAD)",
+    "started_at": "2026-04-03T09:45:00.000Z",
+    "resolved_at": "2026-04-04T02:13:27.167Z",
+    "problem_found": "foi FEITO ANALISE\n",
+    "solution_applied": "ADADAD",
+    "observations": ""
+  },
+  {
+    "id": 2,
+    "machine_id": 3,
+    "machine_name": "Misturador 03",
+    "description": "[ALERTA AUTOMÁTICO] Vibração Excessiva: Vibração acima do normal detectada no motor principal",
+    "status": "Resolvido",
+    "tipo_area": "mecânica",
+    "created_at": "2026-04-03T10:15:00.000Z",
+    "alert_id": 2,
+    "technician": "Coimbra User (ID: 37809747)",
+    "started_at": "2026-04-12T00:33:44.070Z",
+    "resolved_at": "2026-04-12T00:34:37.416Z",
+    "problem_found": "Problema de vibração excessiva na maquina misturador 3 no bambury",
+    "solution_applied": "troquei bobina e peça",
+    "observations": ""
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "machine_id": 1,
+    "machine_name": "Extrusora 01",
+    "type": "Temperatura Crítica",
+    "severity": "critical",
+    "message": "Temperatura acima do limite crítico detectada",
+    "value": 95,
+    "threshold": 85,
+    "status": "active",
+    "created_at": "2026-04-03T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "machine_id": 3,
+    "machine_name": "Misturador 03",
+    "type": "Vibração Excessiva",
+    "severity": "high",
+    "message": "Vibração acima do normal detectada no motor principal",
+    "status": "resolved",
+    "created_at": "2026-04-03T10:15:00.000Z",
+    "resolved_at": "2026-04-12T00:34:37.422Z"
+  },
+  {
+    "id": 3,
+    "machine_id": 2,
+    "machine_name": "Prensa Hidráulica PH-01",
+    "type": "Pressão Anormal",
+    "severity": "medium",
+    "message": "Pressão do sistema fora dos parâmetros normais",
+    "value": 150,
+    "threshold": 140,
+    "status": "active",
+    "created_at": "2026-04-03T10:30:00.000Z"
+  },
+  {
+    "id": 4,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (7.91mm/s) combinada com alta corrente (22.1A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:30:58.270Z"
+  },
+  {
+    "id": 5,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (25.6A) com tensão normal (221.6V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:30:58.719Z"
+  },
+  {
+    "id": 6,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (25.3A) com tensão normal (221.4V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:02.439Z"
+  },
+  {
+    "id": 7,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (25.9A) com tensão normal (222.8V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:07.697Z"
+  },
+  {
+    "id": 8,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (7.96mm/s) combinada com alta corrente (22.5A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:12.700Z"
+  },
+  {
+    "id": 9,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (25.1A) com tensão normal (222.3V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:17.698Z"
+  },
+  {
+    "id": 10,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (26.9A) com tensão normal (222.6V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:22.741Z"
+  },
+  {
+    "id": 11,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (7.26mm/s) combinada com alta corrente (24.4A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:27.696Z"
+  },
+  {
+    "id": 12,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (8.84mm/s) combinada com alta corrente (22.6A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:32.678Z"
+  },
+  {
+    "id": 13,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (8.76mm/s) combinada com alta corrente (24.2A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:37.691Z"
+  },
+  {
+    "id": 14,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (8.25mm/s) combinada com alta corrente (24.7A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:42.689Z"
+  },
+  {
+    "id": 15,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (9.06mm/s) combinada com alta corrente (24.4A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:47.685Z"
+  },
+  {
+    "id": 16,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (6.93mm/s) combinada com alta corrente (24.6A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:52.683Z"
+  },
+  {
+    "id": 17,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (8.08mm/s) combinada com alta corrente (22.8A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:31:57.686Z"
+  },
+  {
+    "id": 18,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (6.59mm/s) combinada com alta corrente (22.4A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:32:02.685Z"
+  },
+  {
+    "id": 19,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (26.1A) com tensão normal (222.9V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:32:07.693Z"
+  },
+  {
+    "id": 20,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (8.35mm/s) combinada com alta corrente (24.6A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:32:12.694Z"
+  },
+  {
+    "id": 21,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (7.21mm/s) combinada com alta corrente (24.8A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:32:17.689Z"
+  },
+  {
+    "id": 22,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (8.52mm/s) combinada com alta corrente (23.2A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:32:22.678Z"
+  },
+  {
+    "id": 23,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (6.76mm/s) combinada com alta corrente (24.4A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:32:57.693Z"
+  },
+  {
+    "id": 24,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Desgaste de Rolamento / Desalinhamento",
+    "severity": "critical",
+    "message": "Vibração excessiva (6.66mm/s) combinada com alta corrente (23.1A) sugere desgaste mecânico ou desalinhamento de eixos.",
+    "status": "active",
+    "created_at": "2026-04-12T00:33:15.933Z"
+  },
+  {
+    "id": 25,
+    "machine_id": 1017,
+    "machine_name": "ZF",
+    "type": "Sobrecarga / Esforço Mecânico",
+    "severity": "high",
+    "message": "Corrente elevada (26.6A) com tensão normal (221.3V) indica que a máquina está sofrendo esforço mecânico excessivo.",
+    "status": "active",
+    "created_at": "2026-04-12T00:33:17.434Z"
+  }
+]

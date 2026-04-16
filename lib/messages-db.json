@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "sender": "Elétrica",
+    "recipient": "Você",
+    "content": "Olá, a manutenção na Prensa 02 foi concluída com sucesso.",
+    "timestamp": "2026-04-16T14:02:38.824Z",
+    "read": true,
+    "urgent": false
+  },
+  {
+    "id": 2,
+    "sender": "Você",
+    "recipient": "Elétrica",
+    "content": "Ótimo, vou testar a máquina agora.",
+    "timestamp": "2026-04-16T14:12:38.825Z",
+    "read": true,
+    "urgent": false
+  },
+  {
+    "id": 3,
+    "sender": "Elétrica",
+    "recipient": "Você",
+    "content": "Qualquer problema nos avise imediatamente.",
+    "timestamp": "2026-04-16T14:22:38.825Z",
+    "read": false,
+    "urgent": true
+  }
+]

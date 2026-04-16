@@ -1,0 +1,164 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* PALETA PIRELLI - MODO CLARO */
+  /* Fundo branco com textos em preto */
+  --background: #FFFFFF;
+  --foreground: #1A1A1A;
+  
+  --card: #F8F8F8;
+  --card-foreground: #1A1A1A;
+  
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A1A;
+  
+  /* Vermelho Pirelli como cor primária */
+  --primary: #E4002B;
+  --primary-foreground: #FFFFFF;
+  
+  /* Amarelo Pirelli como cor secundária */
+  --secondary: #FDD000;
+  --secondary-foreground: #1A1A1A;
+  
+  --muted: #E5E5E5;
+  --muted-foreground: #666666;
+  
+  /* Amarelo para acentos */
+  --accent: #FDD000;
+  --accent-foreground: #1A1A1A;
+  
+  /* Vermelho para destrutivo */
+  --destructive: #E4002B;
+  --destructive-foreground: #FFFFFF;
+  
+  /* Bordas em preto para contraste */
+  --border: #1A1A1A;
+  --input: #1A1A1A;
+  --ring: #E4002B;
+  
+  /* Gráficos com as cores da marca */
+  --chart-1: #E4002B;
+  --chart-2: #FDD000;
+  --chart-3: #1A1A1A;
+  --chart-4: #E4002B;
+  --chart-5: #FDD000;
+  
+  --radius: 0.625rem;
+  
+  /* Sidebar PRETA - identidade Pirelli */
+  --sidebar: #1A1A1A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #FDD000;
+  --sidebar-primary-foreground: #1A1A1A;
+  --sidebar-accent: #E4002B;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #E4002B;
+  --sidebar-ring: #FDD000;
+}
+
+.dark {
+  /* PALETA PIRELLI - MODO ESCURO */
+  /* Fundo PRETO com textos em branco */
+  --background: #0A0A0A;
+  --foreground: #FFFFFF;
+  
+  --card: #1A1A1A;
+  --card-foreground: #FFFFFF;
+  
+  --popover: #0A0A0A;
+  --popover-foreground: #FFFFFF;
+  
+  /* Amarelo ganha destaque no preto */
+  --primary: #FDD000;
+  --primary-foreground: #1A1A1A;
+  
+  /* Vermelho como secundário */
+  --secondary: #E4002B;
+  --secondary-foreground: #FFFFFF;
+  
+  --muted: #333333;
+  --muted-foreground: #AAAAAA;
+  
+  /* Vermelho para acentos */
+  --accent: #E4002B;
+  --accent-foreground: #FFFFFF;
+  
+  /* Vermelho para destrutivo */
+  --destructive: #E4002B;
+  --destructive-foreground: #FFFFFF;
+  
+  /* Bordas em vermelho para destaque */
+  --border: #E4002B;
+  --input: #E4002B;
+  --ring: #FDD000;
+  
+  /* Gráficos invertidos */
+  --chart-1: #FDD000;
+  --chart-2: #E4002B;
+  --chart-3: #FFFFFF;
+  --chart-4: #FDD000;
+  --chart-5: #E4002B;
+  
+  /* Sidebar PRETA com amarelo */
+  --sidebar: #0A0A0A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #FDD000;
+  --sidebar-primary-foreground: #1A1A1A;
+  --sidebar-accent: #E4002B;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #FDD000;
+  --sidebar-ring: #E4002B;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

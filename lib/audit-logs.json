@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "action": "SYSTEM_INIT",
+    "details": "Sistema de Monitoramento Pirelli inicializado com melhorias de Master Admin e IoT.",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2024-04-11T12:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "action": "DELETE_USER",
+    "details": "Usuário operator excluído",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T00:52:35.503Z"
+  },
+  {
+    "id": 3,
+    "action": "DELETE_USER",
+    "details": "Usuário viewer excluído",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T00:53:05.282Z"
+  },
+  {
+    "id": 4,
+    "action": "CREATE_USER",
+    "details": "Usuário SantDa criado",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T00:54:34.395Z"
+  },
+  {
+    "id": 5,
+    "action": "CREATE_USER",
+    "details": "Usuário Renan criado",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T17:58:14.446Z"
+  },
+  {
+    "id": 6,
+    "action": "DELETE_USER",
+    "details": "Usuário Renan excluído",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T17:58:30.853Z"
+  },
+  {
+    "id": 7,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:20:34.252Z"
+  },
+  {
+    "id": 8,
+    "action": "ADMIN_REAL_LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "target_identifier": "davisantosurina@gmail.com"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:21:12.284Z"
+  },
+  {
+    "id": 9,
+    "action": "DELETE_USER",
+    "details": "Usuário SantDa excluído",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T18:21:23.916Z"
+  },
+  {
+    "id": 10,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:23:00.883Z"
+  },
+  {
+    "id": 11,
+    "action": "CREATE_USER",
+    "details": "Usuário coimbra001 criado",
+    "userId": 1,
+    "username": "coimbra001",
+    "timestamp": "2026-04-12T18:23:24.501Z"
+  },
+  {
+    "id": 12,
+    "action": "ADMIN_REAL_LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "target_identifier": "davisantosurina@gmail.com"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:23:36.600Z"
+  },
+  {
+    "id": 13,
+    "action": "ADMIN_REAL_LOGIN_SUCCESS",
+    "details": {
+      "target_user_id": 2,
+      "target_user_name": "raphaeo",
+      "target_user_area": "elétrica",
+      "impersonation_type": "REAL_LOGIN"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:23:51.702Z"
+  },
+  {
+    "id": 14,
+    "action": "LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "identifier": "raphaelsao"
+    },
+    "userId": null,
+    "username": null,
+    "timestamp": "2026-04-12T18:24:14.270Z"
+  },
+  {
+    "id": 15,
+    "action": "LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "identifier": "raphaelsao"
+    },
+    "userId": null,
+    "username": null,
+    "timestamp": "2026-04-12T18:24:19.447Z"
+  },
+  {
+    "id": 16,
+    "action": "LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "identifier": "coimbra001"
+    },
+    "userId": null,
+    "username": null,
+    "timestamp": "2026-04-12T18:24:32.178Z"
+  },
+  {
+    "id": 17,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:24:37.107Z"
+  },
+  {
+    "id": 18,
+    "action": "ADMIN_REAL_LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "target_identifier": "davisantosurina@gmail.com"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:24:48.432Z"
+  },
+  {
+    "id": 19,
+    "action": "ADMIN_REAL_LOGIN_SUCCESS",
+    "details": {
+      "target_user_id": 2,
+      "target_user_name": "raphaeo",
+      "target_user_area": "elétrica",
+      "impersonation_type": "REAL_LOGIN"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:24:56.072Z"
+  },
+  {
+    "id": 20,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:31:46.859Z"
+  },
+  {
+    "id": 21,
+    "action": "ADMIN_REAL_LOGIN_SUCCESS",
+    "details": {
+      "target_user_id": 2,
+      "target_user_name": "raphaeo",
+      "target_user_area": "elétrica",
+      "impersonation_type": "REAL_LOGIN"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:32:13.728Z"
+  },
+  {
+    "id": 22,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-12T18:32:38.804Z"
+  },
+  {
+    "id": 23,
+    "action": "LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "identifier": "coimbra001"
+    },
+    "userId": null,
+    "username": null,
+    "timestamp": "2026-04-16T15:04:00.046Z"
+  },
+  {
+    "id": 24,
+    "action": "LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "identifier": "coimbra001"
+    },
+    "userId": null,
+    "username": null,
+    "timestamp": "2026-04-16T15:04:05.091Z"
+  },
+  {
+    "id": 25,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-16T15:04:12.673Z"
+  },
+  {
+    "id": 26,
+    "action": "LOGIN_FAILED_INVALID_CREDENTIALS",
+    "details": {
+      "identifier": "coimbra001"
+    },
+    "userId": null,
+    "username": null,
+    "timestamp": "2026-04-16T15:09:08.046Z"
+  },
+  {
+    "id": 27,
+    "action": "LOGIN_SUCCESS",
+    "details": {
+      "user_id": 1,
+      "user_name": "Coimbra User",
+      "user_area": "mecânica"
+    },
+    "userId": 1,
+    "username": "Coimbra User",
+    "timestamp": "2026-04-16T15:09:13.007Z"
+  }
+]
